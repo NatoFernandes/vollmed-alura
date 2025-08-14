@@ -41,7 +41,7 @@ jobs:
             cypress/e2e/login-clinica.cy.js
             cypress/e2e/dashboard.cy.js
           wait-on: 'http://localhost:3000,http://localhost:8080'
-          record: true
+          record: false
           parallel: true
           group: 'Cypress Tests'
         env:
